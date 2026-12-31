@@ -1,0 +1,10 @@
+.gradle/
+build/
+run/
+.idea/
+*.iml
+out/
+bin/
+
+# Original jar: keep it local, do not publish
+seraph.jar

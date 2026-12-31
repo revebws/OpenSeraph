@@ -1,0 +1,7 @@
+[{
+  "name": "Seraph",
+  "modid": "seraph",
+  "version": "${version}",
+  "mcversion": "1.8.9",
+  "authorList": ["SeraphMC"]
+}]
